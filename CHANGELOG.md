@@ -8,4 +8,5 @@ Changes of the [Bing News Scraper](https://apify.com/data_xplorer/bing-news-scra
 - 🌍 40 countries and languages
 - 📅 Time period or exact dates
 - 📈 More than one search can give: extra searches merged without duplicates
+- 🌐 Instant Bing News API (Server mode): `/search?keyword=...` and `/topic?topic=...`
 - 🔗 Direct publisher links, images, descriptions and free full text

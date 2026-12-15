@@ -97,6 +97,17 @@ print(df.groupby("source").size().sort_values(ascending=False).head(10))
 texts = df["fullText"].dropna().tolist()   # for a summarizer, a sentiment model or an LLM
 ```
 
+## Instant API, without the script
+
+The Actor also answers as a web API (Server mode): one HTTP request, the articles in the response, in a few seconds.
+
+```bash
+curl "https://data-xplorer--bing-news-scraper.apify.actor/search?keyword=bitcoin&timeframe=1d&maxArticles=20" \
+  -H "Authorization: Bearer $APIFY_TOKEN"
+```
+
+Routes: `/search?keyword=...` (up to 5 keywords), `/topic?topic=BUSINESS` (up to 3 sections), `POST /` with any run input. Same fields as the script: `market`, `maxArticles`, `extractFullText`...
+
 ## Other tools
 
 Need Google News too? See [google-news-api-python](https://github.com/dataxplore19/google-news-api-python).
